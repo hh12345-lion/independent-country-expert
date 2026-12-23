@@ -31,24 +31,30 @@ const faqs = [
   {
     question: "How does Adam Pipe 2025 affect country expert reports?",
     answer:
-      "Adam Pipe October 2025 guidance requires experts to distinguish assumed facts from independent analysis, cite dated primary sources, and avoid advocacy language that damages tribunal credibility.",
+      // Replaced 23 Dec 2026: "Adam Pipe October 2025 guidance requires experts to distinguish assumed facts from independent analysis, cite dated primary sources, and avoid advocacy language that damages tribunal credibility.",
+      "It does not change the rules. The guide, by barrister Adam Pipe of No.8 Chambers, sets out section 9 of the Practice Direction alongside the leading cases, including the duties to state the assumptions behind an opinion and not to act as an advocate.",
   },
 ];
 
 const frameworkComparison = [
   ["Ikarian Reefer [1993]", "Paramount duty to tribunal", "Independence over instructing party"],
   ["CPR Part 35", "Expert evidence rules (civil, applied by analogy)", "Assist tribunal; state instructions"],
-  ["Practice Direction 2024", "Immigration tribunal expert procedure", "Report structure; 20-page default; exchange deadlines"],
-  ["Adam Pipe Oct 2025", "Expert report quality guidance", "Assumed facts vs opinion; advocacy risk"],
+  // Replaced 23 Dec 2026: ["Practice Direction 2024", "Immigration tribunal expert procedure", "Report structure; 20-page default; exchange deadlines"],
+  ["Practice Direction 2024", "Immigration tribunal expert procedure", "Required contents; 20-page limit; statement of truth"],
+  // Replaced 23 Dec 2026: ["Adam Pipe Oct 2025", "Expert report quality guidance", "Assumed facts vs opinion; advocacy risk"],
+  ["Adam Pipe Oct 2025", "Practical guide by a barrister", "Tribunal rules and leading cases in one place"],
 ];
 
 const dutiesTable = [
   ["Paramount duty to tribunal", "Ikarian Reefer [1993]", "Expert must assist tribunal, not party"],
   ["Report structure and length", "Practice Direction 2024", "Default 20-page limit; mandatory sections"],
-  ["Assumed facts vs opinion", "Adam Pipe Oct 2025", "Clear distinction required; no advocacy"],
-  ["Source dating and methodology", "CPR Part 35; Adam Pipe 2025", "Dated primary sources; limitations stated"],
+  // Replaced 23 Dec 2026: ["Assumed facts vs opinion", "Adam Pipe Oct 2025", "Clear distinction required; no advocacy"],
+  ["Assumed facts vs opinion", "Ikarian Reefer [1993]; PD 9.3", "Clear distinction required; no advocacy"],
+  // Replaced 23 Dec 2026: ["Source dating and methodology", "CPR Part 35; Adam Pipe 2025", "Dated primary sources; limitations stated"],
+  ["Source dating and methodology", "CPR Part 35; PD 9.3", "Dated primary sources; limitations stated"],
   ["Independence at oral evidence", "CPR Part 35.4", "Honest answers under cross-examination"],
-  ["Joint expert meetings", "Practice Direction 2024", "Genuine agreement; no collusion"],
+  // Replaced 23 Dec 2026: ["Joint expert meetings", "Practice Direction 2024", "Genuine agreement; no collusion"],
+  ["Joint expert meetings", "Tribunal directions", "Genuine agreement; no collusion"],
   ["Legal Aid compliance", "LAA prior authority", "Fee rates; instruction before exchange"],
 ];
 
@@ -124,10 +130,11 @@ export default function ExpertIndependenceFrameworkPage() {
         <h2 className="mt-10 text-xl font-bold text-[#171D1E]">
           Three-Framework Comparison for Country Experts
         </h2>
+        {/* Replaced 23 Dec 2026: expert duties, and Practice Direction 2024 procedural requirements, with Adam Pipe 2025 guidance on assumed facts and advocacy risk. */}
         <p className="mt-4 text-[#364142] leading-relaxed">
           UK immigration tribunal country experts must comply with Ikarian Reefer independence principles, CPR Part 35
-          expert duties, and Practice Direction 2024 procedural requirements, with Adam Pipe 2025 guidance on
-          assumed facts and advocacy risk.
+          expert duties, and Practice Direction 2024 procedural requirements. Adam Pipe&apos;s 2025 guide
+          brings the tribunal rules and leading cases together.
         </p>
         <div className="mt-6">
           <ResponsiveTableWrap label="Swipe to view framework comparison table">
@@ -177,11 +184,12 @@ export default function ExpertIndependenceFrameworkPage() {
         >
           Practice Direction 2024: Report Requirements
         </h2>
+        {/* Replaced 23 Dec 2026: Immigration Tribunal Practice Direction 2024 introduces mandatory expert report structure, a default 20-page limit, independence standards, and strict exchange deadlines. Reports must include: the expert&apos;s qualifications and experience; the substance of instructions; a statement of truth; a declaration of compliance with the expert&apos;s duty to the tribunal; and clear identification of sources. */}
         <p className="mt-4 text-[#364142] leading-relaxed">
-          Immigration Tribunal Practice Direction 2024 introduces mandatory expert report structure, a default
-          20-page limit, independence standards, and strict exchange deadlines. Reports must include: the expert&apos;s
-          qualifications and experience; the substance of instructions; a statement of truth; a declaration of
-          compliance with the expert&apos;s duty to the tribunal; and clear identification of sources.
+          Section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 sets a 20-page limit and lists what a
+          report must contain. That includes the expert&apos;s qualifications; the material relied on; the letter of
+          instruction, attached; a summary of conclusions; a statement that the expert understands their duty to the
+          tribunal; and a statement of truth. Deadlines come from the tribunal&apos;s directions in each case.
         </p>
         <p className="mt-4 text-[#364142] leading-relaxed">
           Non-compliant expert evidence may be refused or given reduced weight at hearing. Solicitors should ensure
@@ -196,14 +204,16 @@ export default function ExpertIndependenceFrameworkPage() {
         >
           Adam Pipe Guidance 2025: Assumed Facts and Advocacy Risk
         </h2>
+        {/* Replaced 23 Dec 2026: October 2025 guidance by Adam Pipe of No.8 Chambers reinforces that experts must distinguish assumed facts from independent analysis. Reports that read as advocacy, conclusions following inexorably from assumed facts without independent verification, damage credibility and may result in the tribunal giving the report reduced weight or disregarding it entirely. */}
         <p className="mt-4 text-[#364142] leading-relaxed">
-          October 2025 guidance by Adam Pipe of No.8 Chambers reinforces that experts must distinguish assumed facts
-          from independent analysis. Reports that read as advocacy, conclusions following inexorably from assumed
-          facts without independent verification, damage credibility and may result in the tribunal giving the
-          report reduced weight or disregarding it entirely.
+          The October 2025 guide by Adam Pipe of No.8 Chambers sets out the tribunal&apos;s rules alongside the leading
+          cases. Those cases say an expert must state the facts or assumptions behind an opinion and must not act as an
+          advocate. In AAW (expert evidence - weight) [2015] UKUT 673 (IAC), the Upper Tribunal said an expert who does
+          not engage with material that detracts from their view risks being seen as an advocate for one party.
         </p>
+        {/* Replaced 23 Dec 2026: The guidance identifies red flags including: reports that merely restate CPIN content; conclusions that */}
         <p className="mt-4 text-[#364142] leading-relaxed">
-          The guidance identifies red flags including: reports that merely restate CPIN content; conclusions that
+          When reviewing a draft, watch for: reports that merely restate CPIN content; conclusions that
           mirror the instructing party&apos;s case theory without independent analysis; failure to cite dated primary
           sources; and language suggesting the expert is advancing the client&apos;s case rather than assisting the
           tribunal. Country experts must engage with adverse material and give honest assessments even where they do
@@ -231,8 +241,9 @@ export default function ExpertIndependenceFrameworkPage() {
           their expertise, and face cross-examination from both parties. Independence is tested under questioning,
           experts must give honest answers even where they do not support the client&apos;s case.
         </p>
+        {/* Replaced 23 Dec 2026: Practice Direction 2024 governs joint expert meetings before hearings. Experts must engage genuinely, identify areas of agreement and disagreement, and produce joint statements reflecting authentic positions. */}
         <p className="mt-4 text-[#364142] leading-relaxed">
-          Practice Direction 2024 governs joint expert meetings before hearings. Experts must engage genuinely,
+          Where the tribunal directs experts to meet before a hearing, they must engage genuinely,
           identify areas of agreement and disagreement, and produce joint statements reflecting authentic positions.
           Solicitors should prepare experts for cross-examination by ensuring consistency between written and oral
           testimony and rehearsing methodology and source selection.

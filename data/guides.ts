@@ -24,14 +24,16 @@ export const guides: Guide[] = [
       {
         heading: "CPR Part 35 and Practice Direction 2024",
         content: [
-          "CPR Part 35 governs expert evidence and is applied by analogy in immigration tribunal proceedings. Practice Direction 2024 introduces mandatory report structure, a default 20-page limit, and strict exchange deadlines. Non-compliant expert evidence may be refused or given reduced weight.",
+          // Replaced 23 Dec 2026: "CPR Part 35 governs expert evidence and is applied by analogy in immigration tribunal proceedings. Practice Direction 2024 introduces mandatory report structure, a default 20-page limit, and strict exchange deadlines. Non-compliant expert evidence may be refused or given reduced weight.",
+          "CPR Part 35 governs expert evidence and is applied by analogy in immigration tribunal proceedings. Section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 sets a 20-page limit, lists what a report must contain, and requires a statement of truth. Deadlines come from the tribunal's directions in each case. Non-compliant expert evidence may be refused or given reduced weight.",
           "Solicitors should ensure letters of instruction comply with PD 2024 requirements and that experts understand the mandatory report sections before commencing work.",
         ],
       },
       {
         heading: "Adam Pipe Guidance 2025",
         content: [
-          "The October 2025 guidance by Adam Pipe reinforces that experts must distinguish assumed facts from independent analysis. Reports that read as advocacy, where conclusions follow inexorably from assumed facts without independent verification, damage credibility and may result in reduced tribunal weight.",
+          // Replaced 23 Dec 2026: "The October 2025 guidance by Adam Pipe reinforces that experts must distinguish assumed facts from independent analysis. Reports that read as advocacy, where conclusions follow inexorably from assumed facts without independent verification, damage credibility and may result in reduced tribunal weight.",
+          "A practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own. The cases it collects say an expert must state the assumptions behind an opinion and must not act as an advocate.",
           "Experts must state limitations clearly, cite dated primary sources, and avoid language that suggests they are advancing the client's case rather than assisting the tribunal.",
         ],
       },
@@ -54,7 +56,8 @@ export const guides: Guide[] = [
       {
         heading: "Letter of Instruction",
         content: [
-          "The letter of instruction should set out the expert's duty to the tribunal, the questions to be addressed, assumed facts (clearly distinguished from matters requiring independent analysis), documents enclosed, and the deadline for the report. Practice Direction 2024 specifies mandatory content for expert instructions.",
+          // Replaced 23 Dec 2026: "The letter of instruction should set out the expert's duty to the tribunal, the questions to be addressed, assumed facts (clearly distinguished from matters requiring independent analysis), documents enclosed, and the deadline for the report. Practice Direction 2024 specifies mandatory content for expert instructions.",
+          "The letter of instruction should set out the expert's duty to the tribunal, the questions to be addressed, assumed facts (clearly distinguished from matters requiring independent analysis), documents enclosed, and the deadline for the report. Practice Direction 2024 requires the letter to be attached to the report and to include the disputed issues.",
           "Include the appellant's full profile: nationality, ethnicity, clan, region, political associations, and the specific harm feared. Generic instructions produce generic reports that tribunals give reduced weight.",
         ],
       },
@@ -106,7 +109,8 @@ export const guides: Guide[] = [
         heading: "When to Instruct Both",
         content: [
           "Solicitors frequently cite the relevant CPIN in submissions while instructing an expert to provide profile-specific analysis that supplements or challenges CPIN conclusions. This is particularly important where the CPIN does not address the appellant's profile or relies on outdated sources.",
-          "Expert reports that merely restate CPIN content without independent analysis are identified as a red flag in the Adam Pipe 2025 guidance.",
+          // Replaced 23 Dec 2026: "Expert reports that merely restate CPIN content without independent analysis are identified as a red flag in the Adam Pipe 2025 guidance.",
+          "Expert reports that merely restate CPIN content without independent analysis add little for the tribunal.",
         ],
       },
       {
@@ -173,7 +177,8 @@ export const guides: Guide[] = [
       {
         heading: "Joint Expert Meetings",
         content: [
-          "Where multiple experts are instructed, Practice Direction 2024 requires joint meetings before the hearing. Experts must engage genuinely, identify areas of agreement and disagreement, and produce a joint statement reflecting authentic positions, not collusion or negotiated advocacy.",
+          // Replaced 23 Dec 2026: "Where multiple experts are instructed, Practice Direction 2024 requires joint meetings before the hearing. Experts must engage genuinely, identify areas of agreement and disagreement, and produce a joint statement reflecting authentic positions, not collusion or negotiated advocacy.",
+          "Where multiple experts are instructed, the tribunal may direct them to meet before the hearing. Experts must engage genuinely, identify areas of agreement and disagreement, and produce a joint statement reflecting authentic positions, not collusion or negotiated advocacy.",
         ],
       },
       {

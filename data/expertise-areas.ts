@@ -22,7 +22,8 @@ export const expertiseAreas: ExpertiseArea[] = [
     content: [
       "Country condition analysis is the foundation of most asylum and immigration tribunal appeals. An independent country expert assesses security, governance, human rights, and socio-political conditions in the appellant's country of origin, applied to their specific profile, region, and circumstances rather than generic Home Office policy summaries.",
       "Under Ikarian Reefer [1993] 2 Lloyd's Rep 68, country experts owe a paramount duty to the tribunal. Reports must cite dated primary sources including ACLED conflict data, UNHCR position papers, FCO travel advice, NGO field reports, and academic research. Regional variation within countries is critical: conditions in Mogadishu differ radically from Somaliland; Lagos from the Niger Delta; Karachi from rural Punjab.",
-      "Immigration Tribunal Practice Direction 2024 requires structured expert reports with a default 20-page limit. Adam Pipe guidance (October 2025) reinforces that experts must distinguish assumed facts from independent analysis and avoid advocacy. Tribunals increasingly scrutinise generic or copy-paste country reports that merely restate CPIN content without profile-specific methodology.",
+      // Replaced 23 Dec 2026: "Immigration Tribunal Practice Direction 2024 requires structured expert reports with a default 20-page limit. Adam Pipe guidance (October 2025) reinforces that experts must distinguish assumed facts from independent analysis and avoid advocacy. Tribunals increasingly scrutinise generic or copy-paste country reports that merely restate CPIN content without profile-specific methodology.",
+      "Section 9 of the First-tier Tribunal's 2024 Practice Direction sets a 20-page limit and lists what an expert report must contain. The Ikarian Reefer duties require experts to state the assumptions behind an opinion and avoid advocacy. Tribunals increasingly scrutinise generic or copy-paste country reports that merely restate CPIN content without profile-specific methodology.",
     ],
     faqs: [
       {
@@ -100,7 +101,8 @@ export const expertiseAreas: ExpertiseArea[] = [
     content: [
       "Home Office Country Policy Information Notes (CPINs) provide the starting point for country evidence in asylum appeals but are not binding on tribunals. Independent country experts identify gaps, outdated material, and mischaracterisations in CPIN analysis, providing dated primary source rebuttal tailored to the appellant's specific profile.",
       "Effective CPIN challenge reports do not simply disagree with Home Office conclusions. They demonstrate methodology: which sources the CPIN relied on, what more recent material exists, how regional or profile-specific conditions differ from the CPIN's general findings, and what limitations apply to the expert's own analysis.",
-      "Tribunals weigh all evidence. Independent expert reports demonstrating methodology, dated sources, and profile-specific analysis frequently carry significant weight, particularly where CPIN material is generic, outdated, or fails to address the appellant's circumstances. Adam Pipe 2025 guidance warns against reports that read as advocacy; CPIN challenges must be evidence-led.",
+      // Replaced 23 Dec 2026: "Tribunals weigh all evidence. Independent expert reports demonstrating methodology, dated sources, and profile-specific analysis frequently carry significant weight, particularly where CPIN material is generic, outdated, or fails to address the appellant's circumstances. Adam Pipe 2025 guidance warns against reports that read as advocacy; CPIN challenges must be evidence-led.",
+      "Tribunals weigh all evidence. Independent expert reports demonstrating methodology, dated sources, and profile-specific analysis frequently carry significant weight, particularly where CPIN material is generic, outdated, or fails to address the appellant's circumstances. Reports that read as advocacy risk being given less weight, so CPIN challenges must be evidence-led.",
     ],
     faqs: [
       {
@@ -177,7 +179,8 @@ export const expertiseAreas: ExpertiseArea[] = [
     h1: "Fresh Claim Country Update Expert Witness UK",
     content: [
       "Fresh claims and further submissions rely on new or previously unconsidered material that materially affects the risk assessment. Country experts provide update reports addressing changed conditions since the last decision, security deterioration, new country guidance, changed personal circumstances, or updated CPIN material the previous decision did not address.",
-      "Source currency is critical for fresh claims. Adam Pipe 2025 and tribunal practice require dated primary sources demonstrating awareness of conditions at the date of the report. An expert report citing conditions from two years ago will carry little weight in a fresh claim relying on changed circumstances.",
+      // Replaced 23 Dec 2026: "Source currency is critical for fresh claims. Adam Pipe 2025 and tribunal practice require dated primary sources demonstrating awareness of conditions at the date of the report. An expert report citing conditions from two years ago will carry little weight in a fresh claim relying on changed circumstances.",
+      "Source currency is critical for fresh claims. Tribunals expect dated primary sources demonstrating awareness of conditions at the date of the report. An expert report citing conditions from two years ago will carry little weight in a fresh claim relying on changed circumstances.",
       "Update reports should clearly identify what has changed since the previous decision, which sources document the change, and how the change affects the appellant's specific risk profile. Generic country deterioration without profile-specific application is unlikely to satisfy the fresh claim threshold.",
     ],
     faqs: [
@@ -189,7 +192,8 @@ export const expertiseAreas: ExpertiseArea[] = [
       {
         question: "How current must expert sources be?",
         answer:
-          "Adam Pipe 2025 and tribunal practice require dated primary sources. Experts must demonstrate awareness of conditions at the date of the report, particularly critical for fresh claims relying on changed circumstances.",
+          // Replaced 23 Dec 2026: "Adam Pipe 2025 and tribunal practice require dated primary sources. Experts must demonstrate awareness of conditions at the date of the report, particularly critical for fresh claims relying on changed circumstances.",
+          "Tribunals expect dated primary sources. Experts must demonstrate awareness of conditions at the date of the report, particularly critical for fresh claims relying on changed circumstances.",
       },
     ],
     relatedExpertise: ["cpin-challenge-reports", "country-condition-analysis", "return-deportation-risk"],
@@ -203,7 +207,8 @@ export const expertiseAreas: ExpertiseArea[] = [
     h1: "Oral Evidence Country Expert UK | FTT & UT Hearings",
     content: [
       "Country experts may be directed to give oral evidence at First-tier Tribunal and Upper Tribunal hearings. The expert confirms their written report, may provide supplementary oral evidence within their area of expertise, and faces cross-examination from both parties. Independence is tested under questioning, experts must give honest answers even where they do not support the instructing party's case.",
-      "Immigration Tribunal Practice Direction 2024 governs joint expert meetings before hearings. Experts must engage genuinely, identify areas of agreement and disagreement, and must not collude. Joint statements should reflect authentic expert positions, not negotiated advocacy positions.",
+      // Replaced 23 Dec 2026: "Immigration Tribunal Practice Direction 2024 governs joint expert meetings before hearings. Experts must engage genuinely, identify areas of agreement and disagreement, and must not collude. Joint statements should reflect authentic expert positions, not negotiated advocacy positions.",
+      "Where the tribunal directs experts to meet before a hearing, they must engage genuinely, identify areas of agreement and disagreement, and must not collude. Joint statements should reflect authentic expert positions, not negotiated advocacy positions.",
       "Solicitors should prepare experts for cross-examination by ensuring consistency between written and oral testimony, rehearsing methodology and source selection, and anticipating challenges on independence, dated sources, and assumed facts. Experts who appear partisan or unprepared damage both their credibility and the client's case.",
     ],
     faqs: [

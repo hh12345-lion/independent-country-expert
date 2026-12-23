@@ -21,7 +21,8 @@ export const caseTypes: CaseType[] = [
     h1: "Independent Country Expert for First-tier Tribunal Asylum Appeals",
     content: [
       "First-tier Tribunal (Immigration and Asylum Chamber) appeals are the primary forum for challenging Home Office refusals. Independent country expert reports provide the objective, profile-specific evidence tribunals require to assess credibility, risk on return, state protection, and internal relocation.",
-      "Reports must comply with Immigration Tribunal Practice Direction 2024 and the Adam Pipe October 2025 guide on expert reports. The default 20-page limit, mandatory report structure, and independence standards apply to all country expert evidence in FTT proceedings.",
+      // Replaced 23 Dec 2026: "Reports must comply with Immigration Tribunal Practice Direction 2024 and the Adam Pipe October 2025 guide on expert reports. The default 20-page limit, mandatory report structure, and independence standards apply to all country expert evidence in FTT proceedings.",
+      "Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024. Its 20-page limit, required contents, and statement of duty to the tribunal apply to all country expert evidence in FTT proceedings.",
       "Early instruction is critical. Allow 2 to 3 weeks for a standard report. Independent Country Expert routes FTT instructions to the appropriate jurisdiction-specific expert across the network.",
     ],
     faqs: [
@@ -46,7 +47,8 @@ export const caseTypes: CaseType[] = [
       "Independent country expert witness for Upper Tribunal asylum appeals. Country guidance, departure cases, oral evidence, and highest evidential standards.",
     h1: "Independent Country Expert for Upper Tribunal Proceedings",
     content: [
-      "Upper Tribunal (Immigration and Asylum Chamber) proceedings include appeals from FTT decisions, country guidance applications, and departure from guidance cases. Expert evidence in UT work must meet the highest evidential standards under CPR Part 35 and Practice Direction 2024.",
+      // Replaced 23 Dec 2026: "Upper Tribunal (Immigration and Asylum Chamber) proceedings include appeals from FTT decisions, country guidance applications, and departure from guidance cases. Expert evidence in UT work must meet the highest evidential standards under CPR Part 35 and Practice Direction 2024.",
+      "Upper Tribunal (Immigration and Asylum Chamber) proceedings include appeals from FTT decisions, country guidance applications, and departure from guidance cases. Expert evidence in UT work must meet the highest evidential standards under CPR Part 35 principles and the practice directions that apply in the Upper Tribunal. The 2024 Practice Direction covers only the First-tier Tribunal.",
       "Oral evidence is more common in Upper Tribunal proceedings, particularly country guidance cases. Experts must be prepared for rigorous cross-examination on methodology, source selection, and independence.",
       "Independent Country Expert coordinates UT instructions to specialists with tribunal acceptance records and experience in country guidance and complex multi-jurisdictional analysis.",
     ],
@@ -59,7 +61,8 @@ export const caseTypes: CaseType[] = [
       {
         question: "What standards apply to UT expert reports?",
         answer:
-          "CPR Part 35, Practice Direction 2024, and Adam Pipe 2025 guidance all apply. UT reports require the highest methodological rigour, dated primary sources, and demonstrable independence.",
+          // Replaced 23 Dec 2026: "CPR Part 35, Practice Direction 2024, and Adam Pipe 2025 guidance all apply. UT reports require the highest methodological rigour, dated primary sources, and demonstrable independence.",
+          "CPR Part 35 principles and the practice directions that apply in the Upper Tribunal. The 2024 Practice Direction covers only the First-tier Tribunal. UT reports require the highest methodological rigour, dated primary sources, and demonstrable independence.",
       },
     ],
     relatedExpertise: ["oral-evidence-tribunal", "cpin-challenge-reports", "country-condition-analysis"],
@@ -99,7 +102,8 @@ export const caseTypes: CaseType[] = [
     h1: "Independent Country Expert for Fresh Claims & Further Submissions",
     content: [
       "Fresh claims and further submissions require new or previously unconsidered material that materially affects the risk assessment. Country experts provide update reports addressing changed conditions since the last decision.",
-      "Source currency is critical. Adam Pipe 2025 requires dated primary sources demonstrating awareness of conditions at the report date. Generic country deterioration without profile-specific application is unlikely to satisfy the fresh claim threshold.",
+      // Replaced 23 Dec 2026: "Source currency is critical. Adam Pipe 2025 requires dated primary sources demonstrating awareness of conditions at the report date. Generic country deterioration without profile-specific application is unlikely to satisfy the fresh claim threshold.",
+      "Source currency is critical. Reports need dated primary sources demonstrating awareness of conditions at the report date. Generic country deterioration without profile-specific application is unlikely to satisfy the fresh claim threshold.",
       "Independent Country Expert routes fresh claim instructions urgently where deadlines are tight, ensuring experts with current knowledge of the relevant jurisdiction are available.",
     ],
     faqs: [

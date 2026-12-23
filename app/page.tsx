@@ -33,7 +33,8 @@ const PILLARS = [
   {
     kicker: "Form",
     title: "Practice Direction 2024 ready",
-    body: "Reports follow mandatory structure, independence standards, and exchange discipline. Adam Pipe 2025 guidance on assumed facts versus independent opinion is built into the brief.",
+    // Replaced 23 Dec 2026: body: "Reports follow mandatory structure, independence standards, and exchange discipline. Adam Pipe 2025 guidance on assumed facts versus independent opinion is built into the brief.",
+    body: "Reports include the contents section 9 requires and keep to its 20-page limit. Assumed facts are kept separate from independent opinion.",
   },
 ] as const;
 

@@ -8,7 +8,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Adam Pipe Guidance 2025",
     definition:
-      "October 2025 guidance by Adam Pipe of No.8 Chambers on expert reports in the immigration tribunal. Reinforces distinction between assumed facts and independent opinion, source dating requirements, and advocacy risk in expert reports.",
+      // Replaced 23 Dec 2026: "October 2025 guidance by Adam Pipe of No.8 Chambers on expert reports in the immigration tribunal. Reinforces distinction between assumed facts and independent opinion, source dating requirements, and advocacy risk in expert reports.",
+      "A practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own.",
     link: "/expert-independence-framework#adam-pipe-2025",
   },
   {
@@ -24,7 +25,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Assumed Facts",
     definition:
-      "Facts assumed for the purpose of expert analysis, as distinguished from matters requiring independent verification. Adam Pipe 2025 requires clear distinction between assumed facts and independent expert opinion.",
+      // Replaced 23 Dec 2026: "Facts assumed for the purpose of expert analysis, as distinguished from matters requiring independent verification. Adam Pipe 2025 requires clear distinction between assumed facts and independent expert opinion.",
+      "Facts assumed for the purpose of expert analysis, as distinguished from matters requiring independent verification. The Ikarian Reefer principles require experts to state the assumptions behind an opinion.",
   },
   {
     term: "Country Condition Report",
@@ -96,7 +98,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Joint Expert Meeting",
     definition:
-      "Meeting between experts instructed by different parties before a tribunal hearing, required under Practice Direction 2024. Must be genuine, identifying agreement and disagreement without collusion.",
+      // Replaced 23 Dec 2026: "Meeting between experts instructed by different parties before a tribunal hearing, required under Practice Direction 2024. Must be genuine, identifying agreement and disagreement without collusion.",
+      "Meeting between experts instructed by different parties before a tribunal hearing, where the tribunal directs one. Must be genuine, identifying agreement and disagreement without collusion.",
   },
   {
     term: "Legal Aid (Expert Witness)",
@@ -111,7 +114,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Practice Direction 2024",
     definition:
-      "Immigration Tribunal Practice Direction on expert evidence introducing mandatory report structure, default 20-page limit, independence standards, and strict exchange deadlines.",
+      // Replaced 23 Dec 2026: "Immigration Tribunal Practice Direction on expert evidence introducing mandatory report structure, default 20-page limit, independence standards, and strict exchange deadlines.",
+      "The First-tier Tribunal's Practice Direction of 1 November 2024. Section 9 covers expert evidence: the 20-page limit, what a report must contain, the statement of duty to the tribunal and the statement of truth.",
     link: "/expert-independence-framework#practice-direction-2024",
   },
   {

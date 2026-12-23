@@ -14,12 +14,15 @@ export const siteFaqs: FAQ[] = [
   {
     question: "How does Practice Direction 2024 affect expert reports?",
     answer:
-      "Practice Direction 2024 introduces mandatory expert report structure, a default 20-page limit, independence standards, and strict exchange deadlines for immigration tribunal proceedings. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
+      // Replaced 23 Dec 2026: "Practice Direction 2024 introduces mandatory expert report structure, a default 20-page limit, independence standards, and strict exchange deadlines for immigration tribunal proceedings. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
+      "Section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 sets a 20-page limit, lists what an expert report must contain, and requires a statement of duty to the tribunal and a statement of truth. Deadlines come from the tribunal's directions in each case. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
   },
   {
-    question: "What did Adam Pipe guidance 2025 change?",
+    // Replaced 23 Dec 2026: question: "What did Adam Pipe guidance 2025 change?",
+    question: "What is the Adam Pipe 2025 guidance?",
     answer:
-      "The October 2025 guidance by Adam Pipe reinforces that experts must distinguish assumed facts from independent analysis. Reports that read as advocacy, where conclusions follow inexorably from assumed facts without independent verification, damage credibility and may result in reduced tribunal weight.",
+      // Replaced 23 Dec 2026: "The October 2025 guidance by Adam Pipe reinforces that experts must distinguish assumed facts from independent analysis. Reports that read as advocacy, where conclusions follow inexorably from assumed facts without independent verification, damage credibility and may result in reduced tribunal weight.",
+      "It is a practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own.",
   },
   {
     question: "What is the difference between a CPIN and an expert report?",

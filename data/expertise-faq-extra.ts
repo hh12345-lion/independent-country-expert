@@ -6,7 +6,8 @@ export const expertiseFaqExtra: Record<string, FAQ[]> = {
     {
       question: "What primary sources should a country condition report cite?",
       answer:
-        "Dated primary sources include ACLED conflict data, UNHCR position papers, FCO travel advice, NGO field reports, and peer-reviewed research. Experts must state source dates and limitations under Practice Direction 2024 and Adam Pipe 2025 guidance.",
+        // Replaced 23 Dec 2026: "Dated primary sources include ACLED conflict data, UNHCR position papers, FCO travel advice, NGO field reports, and peer-reviewed research. Experts must state source dates and limitations under Practice Direction 2024 and Adam Pipe 2025 guidance.",
+        "Dated primary sources include ACLED conflict data, UNHCR position papers, FCO travel advice, NGO field reports, and peer-reviewed research. Practice Direction 2024 requires experts to give details of the material they rely on. They should also state source dates and limitations.",
     },
     {
       question: "How long does a country condition report take to prepare?",
@@ -87,7 +88,8 @@ export const expertiseFaqExtra: Record<string, FAQ[]> = {
     {
       question: "How does Adam Pipe 2025 affect CPIN challenge reports?",
       answer:
-        "Experts must distinguish assumed facts from independent analysis and avoid advocacy. CPIN challenges must be evidence-led with transparent methodology, not partisan disagreement with Home Office policy.",
+        // Replaced 23 Dec 2026: "Experts must distinguish assumed facts from independent analysis and avoid advocacy. CPIN challenges must be evidence-led with transparent methodology, not partisan disagreement with Home Office policy.",
+        "The guide sets out the tribunal rules and leading cases that apply to these reports. Experts must distinguish assumed facts from independent analysis and avoid advocacy. CPIN challenges must be evidence-led with transparent methodology, not partisan disagreement with Home Office policy.",
     },
   ],
   "linguistic-clan-identity": [
@@ -165,7 +167,8 @@ export const expertiseFaqExtra: Record<string, FAQ[]> = {
     {
       question: "What happens at a joint expert meeting?",
       answer:
-        "Under Practice Direction 2024, experts meet before hearing to identify agreement and disagreement. Meetings must be genuine, not collusion. Joint statements reflect authentic expert positions.",
+        // Replaced 23 Dec 2026: "Under Practice Direction 2024, experts meet before hearing to identify agreement and disagreement. Meetings must be genuine, not collusion. Joint statements reflect authentic expert positions.",
+        "Where the tribunal directs it, experts meet before the hearing to identify agreement and disagreement. Meetings must be genuine, not collusion. Joint statements reflect authentic expert positions.",
     },
     {
       question: "Can experts give evidence beyond their written report?",
